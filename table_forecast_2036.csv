@@ -1,0 +1,9 @@
+"outcome","model","est","lo","hi"
+"believing","Cohort + age model (continued decline)",0.142371770246014,0.120126558714706,0.168593387560151
+"believing","Cohort replacement only",0.35908407342134,0.34486819073342,0.372643266017901
+"belonging","Cohort + age model (continued decline)",0.693661309965903,0.640597107534274,0.741609930427906
+"belonging","Cohort replacement only",0.687498424279235,0.664411413924624,0.708601232158691
+"practice_monthly","Cohort + age model (continued decline)",0.0913477092851566,0.0754850312131955,0.113556403590845
+"practice_monthly","Cohort replacement only",0.137593754194712,0.130265821956601,0.145739380703317
+"practice_weekly","Cohort + age model (continued decline)",0.0703892441316927,0.0547882530476483,0.0860640429168192
+"practice_weekly","Cohort replacement only",0.0817043278364435,0.0764680782640234,0.0878655193922333
