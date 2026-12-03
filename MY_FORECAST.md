@@ -1,0 +1,3 @@
+# My Personal Forecast for Religion in Spain (2036)
+
+Based on my analysis of the Spanish WVS data, I expect Spain in 2036 to remain culturally Catholic in name while becoming largely secular in everyday life. Nominal religious belonging will likely stay around 65%–70% because Catholic identity is still tied to family heritage, holidays, and life-cycle ceremonies rather than strict religious doctrine. At the same time, active personal belief will continue to shrink to roughly 20%–30% as older, devout generations pass away and younger cohorts raised in a modern, secular democracy make up the majority of adults. Regular monthly church attendance will become the smallest dimension, dropping to around 10% and turning active churchgoers into a small but committed minority.
